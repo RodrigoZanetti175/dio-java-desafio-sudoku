@@ -2,4 +2,4 @@
 
 ## Diagrama
 
-!["Diagrama do Desafio"](diagrama.png)
+!["Diagrama do Desafio"](Diagrama.png)
